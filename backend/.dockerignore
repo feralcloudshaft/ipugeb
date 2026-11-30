@@ -1,0 +1,19 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.env
+.env*
+data/
+venv/
+.venv/
+env/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+**/.pytest_cache/
+*.md
+docs/
+tests/
+**/__tests__/
+*.log
+.DS_Store
